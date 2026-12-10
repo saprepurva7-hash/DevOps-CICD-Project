@@ -6,7 +6,7 @@ const server = http.createServer((req, res) => {
 
     res.end(`
         <h1>Welcome to My DevOps Project!</h1>
-        <p>My first Node.js application is running.</p>
+        <p>My application is deployed using an automated CI/CD pipeline!</p>
     `);
 });
 
